@@ -1,0 +1,24 @@
+hero {
+    height: 60vh;
+    background: url('https://via.placeholder.com/1200x600') center/cover no-repeat;
+}
+
+
+.product-card {
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        height: 40vh;
+        padding: 20px;
+    }
+}
+
+
+
